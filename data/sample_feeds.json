@@ -1,0 +1,58 @@
+[
+  {
+    "title": "示例：用 n8n 把公开资讯整理成每周简报",
+    "url": "https://example.com/n8n-weekly-brief",
+    "source": "练习数据",
+    "published": "2026-11-27",
+    "content": "这个示例流程从 RSS 读取文章，按关键词打分，再由 AI 生成摘要，最后写入表格并发送邮件。它适合演示重复信息整理任务如何自动化。人工只需要确认输出质量，节省的是复制粘贴和初筛时间。"
+  },
+  {
+    "title": "示例：企业私有知识库的 RAG 交付清单",
+    "url": "https://example.com/rag-checklist",
+    "source": "练习数据",
+    "published": "2026-11-26",
+    "content": "私有知识库项目的关键不是模型本身，而是文档切分、来源标注、权限控制和回答可追溯。交付时应附上样例问题、命中率和未覆盖问题清单，避免把演示效果当成生产效果。"
+  },
+  {
+    "title": "示例：网页采集任务的合规边界",
+    "url": "https://example.com/scraping-boundary",
+    "source": "练习数据",
+    "published": "2026-11-25",
+    "content": "采集公开网页前需要检查网站条款、robots.txt 和请求频率。涉及登录态、个人信息或付费内容时，应先获得授权。自动化交付不应绕过访问控制，也不应存储不必要的敏感数据。"
+  },
+  {
+    "title": "示例：AI 内容生产中的人工复查环节",
+    "url": "https://example.com/human-review",
+    "source": "练习数据",
+    "published": "2026-11-24",
+    "content": "AI 生成内容适合做初稿和归类，但客户交付前必须保留人工复查。复查重点包括事实来源、数字口径、承诺性表述和格式一致性。把复查步骤写进交付说明，可以减少返工和误会。"
+  },
+  {
+    "title": "示例：自由职业项目的验收标准怎么写",
+    "url": "https://example.com/acceptance-criteria",
+    "source": "练习数据",
+    "published": "2026-11-23",
+    "content": "项目开始前先定义输入、输出、交付格式和修改次数。验收标准要可检查，例如生成一份 Markdown 简报、一个 HTML 页面和一份运行截图。模糊的“效果好”不适合作为验收条件。"
+  },
+  {
+    "title": "示例：远程协作中的时区与会议安排",
+    "url": "https://example.com/timezone",
+    "source": "练习数据",
+    "published": "2026-11-22",
+    "content": "远程兼职要确认对方所在时区、固定会议时间和响应窗口。把异步沟通作为默认方式，并要求关键决策留下书面记录，可以减少跨时区协作成本。"
+  },
+  {
+    "title": "重复条目：n8n 每周简报示例",
+    "url": "https://example.com/n8n-weekly-brief",
+    "source": "练习数据",
+    "published": "2026-11-27",
+    "content": "这条用于验证去重逻辑，正常流程中不应重复出现。"
+  },
+  {
+    "title": "示例：不相关的生活随笔",
+    "url": "https://example.com/unrelated",
+    "source": "练习数据",
+    "published": "2026-11-21",
+    "content": "今天天气很好，适合散步。这条用于验证关键词过滤逻辑，不应出现在指定关键词的结果里。"
+  }
+]

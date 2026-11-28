@@ -1,0 +1,10 @@
+flowchart LR
+    A[RSS / 网页 / 表格输入] --> B[JSON 样例数据]
+    B --> C[Python 清洗与去重]
+    C --> D[关键词打分]
+    D --> E[抽取摘要]
+    E --> F[Markdown 简报]
+    E --> G[HTML 简报]
+    F --> H[人工复查]
+    G --> H
+    H --> I[邮件 / 飞书 / Notion 交付]
