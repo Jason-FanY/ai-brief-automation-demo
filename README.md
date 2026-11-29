@@ -68,3 +68,6 @@ python -m unittest discover -s tests -v
 3. 生成一份带截图和说明的 README，作为作品集首页
 4. 按 `docs/OUTREACH.md` 里的模板去远程岗位平台和客户社群接单
 5. 按 [docs/SALES_PLAYBOOK.md](docs/SALES_PLAYBOOK.md) 执行 7 天销售计划，明确卖给谁、去哪找、怎么报价
+6. 用 [docs/DEMO_SAMPLES.md](docs/DEMO_SAMPLES.md) 做 3 张演示截图，作为帖子配图
+7. 用 [docs/OUTREACH_15.md](docs/OUTREACH_15.md) 发首轮 15 条消息
+8. 用 [docs/QUOTE_SHEET.md](docs/QUOTE_SHEET.md) 给客户发一页报价单
