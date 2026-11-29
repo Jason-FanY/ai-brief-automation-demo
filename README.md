@@ -35,6 +35,7 @@ python -m unittest discover -s tests -v
 - [Markdown 简报](examples/output_sample.md)
 - [HTML 简报](examples/output_sample.html)
 - [流程图](workflows/brief_pipeline.mmd)
+- [三张演示配图](docs/DEMO_SAMPLES.md)：行业周报 / 用户反馈 / 竞品监控
 
 ## 可包装成什么服务
 
