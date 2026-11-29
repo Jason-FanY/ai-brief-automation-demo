@@ -72,3 +72,4 @@ python -m unittest discover -s tests -v
 6. 用 [docs/DEMO_SAMPLES.md](docs/DEMO_SAMPLES.md) 做 3 张演示截图，作为帖子配图
 7. 用 [docs/OUTREACH_15.md](docs/OUTREACH_15.md) 发首轮 15 条消息
 8. 用 [docs/QUOTE_SHEET.md](docs/QUOTE_SHEET.md) 给客户发一页报价单
+9. 用 [docs/TARGETS_5.md](docs/TARGETS_5.md) 回复首批 5 个公开目标帖子
