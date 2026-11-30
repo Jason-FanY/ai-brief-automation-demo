@@ -73,3 +73,4 @@ python -m unittest discover -s tests -v
 7. 用 [docs/OUTREACH_15.md](docs/OUTREACH_15.md) 发首轮 15 条消息
 8. 用 [docs/QUOTE_SHEET.md](docs/QUOTE_SHEET.md) 给客户发一页报价单
 9. 用 [docs/TARGETS_5.md](docs/TARGETS_5.md) 回复首批 5 个公开目标帖子
+10. 用 [docs/OUTREACH_LOG.md](docs/OUTREACH_LOG.md) 记录发送结果与后续跟进
